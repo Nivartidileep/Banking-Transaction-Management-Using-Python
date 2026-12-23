@@ -1,0 +1,47 @@
+{
+    "7668460577": {
+        "acc_no": 7668460577,
+        "name": "Lokesh",
+        "phone": "9000625933",
+        "acc_type": "Savings",
+        "pin": "1234",
+        "balance": 500.0,
+        "created": "21-12-2026 15:59:18",
+        "transactions": [
+            {
+                "time": "21-12-2026 15:59:18",
+                "type": "OPENING",
+                "amount": 500.0,
+                "balance": 500.0,
+                "note": "Account opened"
+            },
+            {
+                "time": "21-12-2026 16:01:14",
+                "type": "CLOSE",
+                "amount": 500.0,
+                "balance": 500.0,
+                "note": "Account permanently closed"
+            }
+        ],
+        "status": "CLOSED"
+    },
+    "2392169039": {
+        "acc_no": 2392169039,
+        "name": "Loki",
+        "phone": "1234567890",
+        "acc_type": "Savings",
+        "pin": "1234",
+        "balance": 500.0,
+        "created": "21-12-2026 16:04:40",
+        "transactions": [
+            {
+                "time": "21-12-2026 16:04:40",
+                "type": "OPENING",
+                "amount": 500.0,
+                "balance": 500.0,
+                "note": "Account opened"
+            }
+        ],
+        "status": "ACTIVE"
+    }
+}
